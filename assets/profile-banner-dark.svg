@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Software and applied AI developer banner</title>
+  <desc id="desc">A dark navy canvas with a blue code window, fine grid, and connected machine-learning nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#101d32"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#52d3c2" stop-opacity=".05"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#7690b5" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="280" rx="18" fill="url(#grid)"/>
+  <path d="M0 250H1200" stroke="#58a6ff" stroke-opacity=".38"/>
+  <path d="M690 -10 1040 280h160V0H690Z" fill="url(#glow)"/>
+  <path d="M760 168h154l54-52h118" fill="none" stroke="#58a6ff" stroke-opacity=".75" stroke-width="2"/>
+  <path d="M810 212h104l74-64h140" fill="none" stroke="#52d3c2" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M855 70h88l53 47h130" fill="none" stroke="#58a6ff" stroke-opacity=".42" stroke-width="2"/>
+  <g fill="#0d1728" stroke="#58a6ff" stroke-width="2">
+    <circle cx="760" cy="168" r="6"/><circle cx="914" cy="168" r="6"/><circle cx="1033" cy="116" r="6"/><circle cx="1118" cy="116" r="6"/>
+    <circle cx="810" cy="212" r="6"/><circle cx="914" cy="212" r="6"/><circle cx="988" cy="148" r="6"/><circle cx="1128" cy="148" r="6"/>
+    <circle cx="855" cy="70" r="6"/><circle cx="943" cy="70" r="6"/><circle cx="996" cy="117" r="6"/><circle cx="1126" cy="117" r="6"/>
+  </g>
+  <rect x="58" y="53" width="405" height="174" rx="14" fill="#0c1728" fill-opacity=".85" stroke="#7ca6d8" stroke-opacity=".24"/>
+  <circle cx="82" cy="77" r="4" fill="#f07178"/><circle cx="98" cy="77" r="4" fill="#e5b567"/><circle cx="114" cy="77" r="4" fill="#52c7a5"/>
+  <path d="M84 121 68 137l16 16M130 121l16 16-16 16M112 116l-12 42" fill="none" stroke="#77b7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174 117h160M174 139h117M174 161h143M174 183h95" stroke="#a4bbd8" stroke-opacity=".46" stroke-width="4" stroke-linecap="round"/>
+  <rect x="58" y="244" width="1084" height="3" rx="1.5" fill="#58a6ff" fill-opacity=".18"/>
+  <rect x="58" y="244" width="276" height="3" rx="1.5" fill="#58a6ff"/>
+</svg>
