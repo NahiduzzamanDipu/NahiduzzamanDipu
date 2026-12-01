@@ -73,34 +73,32 @@ My work spans the interface, APIs, databases, and AI features—from full-stack 
   </tr>
 </table>
 
-## GitHub analytics
+## Repository stats &amp; languages
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NahiduzzamanDipu&theme=github_dark">
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NahiduzzamanDipu&theme=default">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NahiduzzamanDipu&theme=default" alt="GitHub contributions and repository statistics">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NahiduzzamanDipu&theme=default" alt="Public GitHub repository statistics">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NahiduzzamanDipu&theme=github_dark">
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NahiduzzamanDipu&theme=default">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NahiduzzamanDipu&theme=default" alt="Most-used languages across public repositories">
   </picture>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=NahiduzzamanDipu&theme=github-dark-blue&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=NahiduzzamanDipu&theme=default&hide_border=true">
-    <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=NahiduzzamanDipu&theme=default&hide_border=true" alt="GitHub contribution streak and longest streak">
-  </picture>
 </div>
 
-### Contribution graph
+## Contribution calendar &amp; snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/58a6ff/NahiduzzamanDipu">
-  <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/0969da/NahiduzzamanDipu">
-  <img src="https://ghchart.rshah.org/0969da/NahiduzzamanDipu" alt="Contribution graph showing daily GitHub activity over the past year">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NahiduzzamanDipu/NahiduzzamanDipu/output/contribution-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NahiduzzamanDipu/NahiduzzamanDipu/output/contribution-snake-light.svg">
+    <img src="https://raw.githubusercontent.com/NahiduzzamanDipu/NahiduzzamanDipu/output/contribution-snake-light.svg" alt="GitHub contribution calendar with green activity cells and a moving snake whose score and length come from the live contribution data">
+  </picture>
+  <br>
+  <sub>Counts and green activity levels come from GitHub’s contribution calendar. <a href="https://github.com/NahiduzzamanDipu">View the original GitHub profile calendar ↗</a></sub>
+</div>
 
 ## Currently working on
 
