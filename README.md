@@ -97,7 +97,7 @@ My work spans the interface, APIs, databases, and AI features—from full-stack 
     <img src="https://raw.githubusercontent.com/NahiduzzamanDipu/NahiduzzamanDipu/output/contribution-snake-light.svg" alt="GitHub contribution calendar with green activity cells and a moving snake whose score and length come from the live contribution data">
   </picture>
   <br>
-  <sub>Counts and green activity levels come from GitHub’s contribution calendar. <a href="https://github.com/NahiduzzamanDipu">View the original GitHub profile calendar ↗</a></sub>
+  <sub>Counts and green activity levels come directly from GitHub’s contribution calendar.</sub>
 </div>
 
 ## Currently working on
