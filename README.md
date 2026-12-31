@@ -9,7 +9,7 @@
   <p><strong>Software Developer · Full-Stack Development · Machine Learning &amp; Computer Vision</strong></p>
   <p>Computer Science &amp; Engineering graduate building useful software and practical AI products.</p>
 
-  <a href="https://mdnahiduzzaman-dipu.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20site-0969DA?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://mdnahiduzzamandipu.top/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20site-0969DA?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://github.com/NahiduzzamanDipu"><img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub profile"></a>
   <a href="https://linkedin.com/in/md-nahiduzzamandipu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
   <a href="mailto:mdnahiduzzamandipu@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-B5473A?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
